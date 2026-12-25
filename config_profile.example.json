@@ -1,0 +1,12 @@
+{
+  "school_name": "",
+  "term": "高三物理",
+  "output_root": "./output_lessons",
+  "textbook_dir": "./textbooks",
+  "class_profile": {
+    "tier_description": "普通高中基础偏弱班型（示例：A组约占1/4冲高，B组约占1/2客观题需强制画图留痕止血，C组约占1/4保基础步骤分）",
+    "cut_ratio": "35%～50%",
+    "lessons_per_lecture": "1～2课时/讲"
+  },
+  "notes": "复制本文件为 config_profile.json 并按本校学情修改；若 school_name 留空，页眉自动显示为“高三物理一轮复习学案 / 作业纸”。"
+}
