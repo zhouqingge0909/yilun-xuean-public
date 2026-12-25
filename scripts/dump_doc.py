@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-列出任意一轮复习教辅教用版 docx 的正文段落：下标、图片尺寸、文字（EQ 域代码以 {…} 显示，可读出分式/根号）
-用法：python3 scripts/dump_doc.py 教用.docx --full
+列出备课组既有复习讲义 / 校本旧学案 / 本讲备选习题库（.docx）的正文段落：下标、图片尺寸、文字（EQ 域代码以 {…} 显示，可读出分式/根号）
+用法：python3 scripts/dump_doc.py 备选习题库.docx --full
 """
 import sys
 from docx import Document

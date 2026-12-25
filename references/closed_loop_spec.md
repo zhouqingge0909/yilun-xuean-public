@@ -24,13 +24,13 @@ SUITE_SPEC = {
     "lecture_title": "9.1 磁场及其对电流的作用",
     "root_out": "./output_lessons/9.1磁场及其对电流的作用",
     "fig_dir": "./scratch/figs",
-    "teacher_src": "./source/教用版学案.docx",
+    "teacher_src": "./source/本讲备选习题库.docx",   # 可选：提供备课组讲义/旧学案/备选题库时填入
     "bank_filename": "1-磁场及其对电流的作用·例题习题全库整合（分类+定级+删留台账）.docx",
     "bank_title": "第1讲　磁场及其对电流的作用（全库分类定级＋新闭环删留台账）",
     "bank_spec": [
         {
             "label": "第一课时　磁场与叠加",
-            "pz": [[5, 13]],  # 源教辅“判断正误”起止段落下标（可选）
+            "pz": [[5, 13]],  # 源讲义/题库“判断正误”起止段落下标（可选）
             "categories": [
                 {
                     "head": "一、考点名称",
@@ -73,7 +73,7 @@ SUITE_SPEC = {
                 {
                     "stars": 1,
                     "num": 2,
-                    "tag": "〔变式1·原教辅习题1〕(2025·江苏卷)",
+                    "tag": "〔变式1 · 题库精选〕(2025·江苏卷)",
                     "stem": "题干……（　　）",
                     "opts": ["选项A　　　B. 选项B", "选项C　　　D. 选项D"],
                     "opt_raw": True,
@@ -90,7 +90,7 @@ SUITE_SPEC = {
             "self_study": {
                 "num": 5,
                 "stars": 3,
-                "tag": "【★A组自研 · 原教辅习题9】",
+                "tag": "【★A组自研 · 拔尖拓展】",
                 "stem": "题干……（　　）",
                 "opts_2col": ["A. ……　　　B. ……", "C. ……　　　D. ……"],
                 "fig": "L1_self.png",
